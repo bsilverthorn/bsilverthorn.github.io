@@ -22,7 +22,7 @@
     "cheerio": "^1.2.0",
     "feed": "^6.0.0",
     "gray-matter": "^4.0.3",
-    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-footnote": "^4.2.0",
     "markdown-it-image-figures": "^2.1.1",
     "tailwindcss": "^4.3.5",
     "vitepress": "^1.6.4",
